@@ -1,0 +1,8 @@
+$ npx jasmine
+Randomized with seed 82147
+Started
+
+No specs found
+Finished in 0.002 seconds
+Incomplete: No specs found
+Randomized with seed 82147 (jasmine --random=true --seed=82147)

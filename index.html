@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interest Rate Calculator | Simple Interest Calculator</title>
+  <meta name="description" content="Calculate simple interest quickly using principal, interest rate, and time with this easy-to-use Interest Rate Calculator.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💰</text></svg>">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="calculator-card">
+    <h1>Interest Rate Calculator</h1>
+    <p class="intro">Enter the values below to calculate simple interest.</p>
+    <form id="interestForm">
+      <label for="principal">Principal amount</label>
+      <input id="principal" type="number" min="0" step="0.01" required>
+      <label for="rate">Annual interest rate (%)</label>
+      <input id="rate" type="number" min="0" step="0.01" required>
+      <label for="time">Time (years)</label>
+      <input id="time" type="number" min="0" step="0.01" required>
+      <button type="submit">Calculate Interest</button>
+    </form>
+    <section class="result" aria-live="polite">
+      <h2>Result</h2>
+      <p id="resultText">Enter values and select Calculate Interest.</p>
+    </section>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>

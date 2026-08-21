@@ -1,0 +1,15 @@
+{
+  "name": "interest-rate-calculator",
+  "version": "1.0.0",
+  "description": "Interest Rate Calculator final project with Jasmine and Webpack",
+  "main": "script.js",
+  "scripts": {
+    "test": "jasmine",
+    "build": "webpack"
+  },
+  "devDependencies": {
+    "jasmine": "^5.4.0",
+    "webpack": "^5.94.0",
+    "webpack-cli": "^5.1.4"
+  }
+}

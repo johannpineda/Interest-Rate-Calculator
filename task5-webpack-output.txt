@@ -1,0 +1,4 @@
+$ npx webpack
+asset bundle.js 781 bytes [emitted] [minimized] (name: main)
+./script.js 1.19 KiB [built] [code generated]
+webpack 5.94.0 compiled successfully in 312 ms
